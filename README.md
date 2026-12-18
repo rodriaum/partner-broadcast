@@ -1,28 +1,32 @@
-# Plugin de Divulgação de Links para Minecraft Java.
+# Partner Broadcast
 
-## Descrição do Projeto
+## Project Description
 
-Este é um plugin básico desenvolvido para servidores Minecraft Java no Bungeecord que permite a divulgação de links por parceiros, YouTubers e streamers. Com este plugin, os jogadores podem usar o comando `/divulgar` seguido pelo link que desejam divulgar. O sistema então exibirá uma mensagem de divulgação no chat, informando que o jogador está compartilhando um link específico.
+A lightweight plugin for Minecraft Java servers running BungeeCord that allows partners, YouTubers and streamers to promote their links. Players can use the `/divulgar` command followed by the link they want to share. The plugin then broadcasts a message in the chat announcing the link.
 
-## Funcionalidades
+## Features
 
-- Comando `/divulgar`: Permite aos jogadores divulgar links no chat do servidor.
-- Mensagem de Divulgação: Quando um jogador usa o comando `/divulgar`, uma mensagem é exibida no chat, informando que o jogador está divulgando um link específico. Por exemplo: "Rodriaum está divulgando um link, acesse em: www.youtube.com/rodriaum".
-- Personalização: É possível personalizar as mensagens de divulgação no arquivo de configuração do plugin.
+- **Broadcast command:** Players can use `/divulgar` to share links in the server chat.
+- **Broadcast messages:** When a player uses the command, a message announces the link they are sharing. For example: "Rodriaum is sharing a link! Visit: www.youtube.com/rodriaum".
+- **Customisation:** Broadcast messages can be customised in the plugin configuration file.
 
-## Como Usar
+## Usage
 
-1. Baixe o plugin e coloque-o na pasta de plugins do seu servidor Bungecord.
-2. Reinicie o servidor.
-3. Os jogadores com permissão podem usar o comando divulgar da forma: `/divulgar <link>`
+1. Download the plugin and place it in your BungeeCord server's plugins directory.
+2. Restart the server.
+3. Players with the required permission can use the command: `/divulgar <link>`.
 
-## Configurações do Plugin
+## Plugin Configuration
+
+The following example uses English messages. The command and permission identifiers remain unchanged.
+
 ```yaml
 permissions:
   broadcast-partner: 'permission.divulgar'
 
 messages:
-  usage-correct: '&cUso correto: /divulgar <link>'
-  broadcast-partner: '&b&lSERVIDOR &7» &a%player% está divulgando! &eAcesse: &b%link%'
-  without-permission: '&cVocê não possui permissões suficientes.'
-  is-console: '&cEste comando só pode ser executado por jogadores.'
+  usage-correct: '&cCorrect usage: /divulgar <link>'
+  broadcast-partner: '&b&lSERVER &7» &a%player% is sharing a link! &eVisit: &b%link%'
+  without-permission: '&cYou do not have sufficient permissions.'
+  is-console: '&cThis command can only be executed by players.'
+```
